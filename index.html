@@ -62,8 +62,8 @@ p{margin:0 0 1em}.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
 .hcard{background:#fff;color:var(--text);border-radius:20px;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
 .hcard h3{font-size:22px;margin-bottom:6px}.hcard p{font-size:14.5px;color:var(--muted);margin-bottom:16px}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pick button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;background:var(--sand);border:1.5px solid transparent;border-radius:14px;padding:14px;cursor:pointer;font:800 15px Manrope,Arial,sans-serif;color:var(--ink);transition:border-color .2s,transform .15s}
-.pick button:hover{border-color:var(--mint)}.pick button:active{transform:scale(.97)}
+.pick button,.pick a{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;background:var(--sand);border:1.5px solid transparent;border-radius:14px;padding:14px;cursor:pointer;font:800 15px Manrope,Arial,sans-serif;color:var(--ink);transition:border-color .2s,transform .15s}
+.pick button:hover,.pick a:hover{border-color:var(--mint)}.pick button:active,.pick a:active{transform:scale(.97)}
 .pick svg{width:26px;height:26px;fill:var(--brand)}
 .hcard small{display:block;margin-top:14px;color:var(--muted);font-size:12.5px}
 /* trust bar */
@@ -197,7 +197,7 @@ p{margin:0 0 1em}.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
  .mbar .btn{padding:12px}body{padding-bottom:70px}#vb{bottom:150px;right:16px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.ftareas a{text-decoration:underline}.nav a{white-space:nowrap}@media(min-width:901px){.hero{min-height:640px;display:flex;align-items:stretch}.hero>.wrap{width:100%}.hero:before{background-position:center 30%}.hero .wrap{align-items:start;padding-top:44px;padding-bottom:40px}.hero h1{font-size:clamp(38px,4.3vw,56px);margin-bottom:14px}.hero p.sub{font-size:18px}.hero .ctas{margin:20px 0 16px}.hcard{padding:20px 22px;margin-top:6px}.hcard h3{font-size:20px;margin-bottom:4px}.hcard p{font-size:13.5px;margin-bottom:12px}.hcard .pick{grid-template-columns:repeat(4,1fr)!important;gap:8px!important}.hcard .pick button{padding:12px 8px!important;font-size:13.5px!important;text-align:center;align-items:center}.hcard .pick button svg{margin:0 auto 6px}.hcard small{margin-top:10px}}</style>
+.ftareas a{text-decoration:underline}.nav a{white-space:nowrap}@media(min-width:901px){.hero{min-height:640px;display:flex;align-items:stretch}.hero>.wrap{width:100%}.hero:before{background-position:center 30%}.hero .wrap{align-items:start;padding-top:44px;padding-bottom:40px}.hero h1{font-size:clamp(38px,4.3vw,56px);margin-bottom:14px}.hero p.sub{font-size:18px}.hero .ctas{margin:20px 0 16px}.hcard{padding:20px 22px;margin-top:6px}.hcard h3{font-size:20px;margin-bottom:4px}.hcard p{font-size:13.5px;margin-bottom:12px}.hcard .pick{grid-template-columns:repeat(4,1fr)!important;gap:8px!important}.hcard .pick button,.pick a{padding:12px 8px!important;font-size:13.5px!important;text-align:center;align-items:center}.hcard .pick button svg,.pick a svg{margin:0 auto 6px}.hcard small{margin-top:10px}}</style>
 </head>
 <body>
 <div class="top"><div class="wrap"><span>201 N Frederick Ave, Gaithersburg, MD · <a href="tel:+12408429293">(240) 842-9293</a></span><span class="fr">English &amp; Français</span></div></div>
@@ -219,12 +219,12 @@ p{margin:0 0 1em}.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
 </div>
 <div class="hcard">
 <h3>What do you need to cover?</h3>
-<p>Pick one to start your free quote. A licensed agent will follow up with your options.</p>
+<p>Pick one to see what it covers and start your free quote. A licensed agent will follow up with your options.</p>
 <div class="pick">
-<button type="button" data-line="Auto"><svg viewBox="0 0 24 24"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4a1 1 0 0 1-1 1h-1v1a1 1 0 0 1-2 0v-1H7v1a1 1 0 0 1-2 0v-1H4a1 1 0 0 1-1-1v-4a2 2 0 0 1 2-2zm2.1 0h9.8l-1.2-3.7a.5.5 0 0 0-.5-.3H8.8a.5.5 0 0 0-.5.3zM6.5 15a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Auto</button>
-<button type="button" data-line="Home / Condo / Renters"><svg viewBox="0 0 24 24"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg>Home &amp; Renters</button>
-<button type="button" data-line="Business"><svg viewBox="0 0 24 24"><path d="M10 4h4a2 2 0 0 1 2 2v1h4a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4V6a2 2 0 0 1 2-2zm0 3h4V6h-4z"/></svg>Business</button>
-<button type="button" data-line="Commercial Auto"><svg viewBox="0 0 24 24"><path d="M2 6h12v9h1V9h4l3 4v4h-2a2.5 2.5 0 0 1-5 0H9a2.5 2.5 0 0 1-5 0H2zm16.5 11a1 1 0 1 0 0 .01zM6.5 17a1 1 0 1 0 0 .01zM16 11v2h4l-1.5-2z"/></svg>Commercial Auto</button>
+<a href="/service/auto/"><svg viewBox="0 0 24 24"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4a1 1 0 0 1-1 1h-1v1a1 1 0 0 1-2 0v-1H7v1a1 1 0 0 1-2 0v-1H4a1 1 0 0 1-1-1v-4a2 2 0 0 1 2-2zm2.1 0h9.8l-1.2-3.7a.5.5 0 0 0-.5-.3H8.8a.5.5 0 0 0-.5.3zM6.5 15a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Auto</a>
+<a href="/service/home/"><svg viewBox="0 0 24 24"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg>Home &amp; Renters</a>
+<a href="/service/business/"><svg viewBox="0 0 24 24"><path d="M10 4h4a2 2 0 0 1 2 2v1h4a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4V6a2 2 0 0 1 2-2zm0 3h4V6h-4z"/></svg>Business</a>
+<a href="/service/commercial-insurance/"><svg viewBox="0 0 24 24"><path d="M2 6h12v9h1V9h4l3 4v4h-2a2.5 2.5 0 0 1-5 0H9a2.5 2.5 0 0 1-5 0H2zm16.5 11a1 1 0 1 0 0 .01zM6.5 17a1 1 0 1 0 0 .01zM16 11v2h4l-1.5-2z"/></svg>Commercial Auto</a>
 </div>
 <small>Prefer to talk? <a href="tel:+12408429293">(240) 842-9293</a> · Mon–Fri 9:30–6, Sat 10–3</small>
 </div>
